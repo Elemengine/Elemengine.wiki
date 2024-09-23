@@ -1,4 +1,4 @@
-# Chapter 0 - Prerequisites
+# Prerequisites
 There are two strict prerequisites you must have before diving into ability development:
 * Knowledge and experience with the Java programming language
 * Ability to use a Java-compatible IDE
@@ -12,7 +12,7 @@ Other useful skills that aren't strictly needed to make an ability:
 
 These will be immensely helpful when making abilities, but the basics will be explained below.
 
-# Chapter 1 - Introduction to Abilities
+# Introduction to Abilities
 Abilities are the way players can use their element(s) to interact with the world around them. For development purposes, they are split into two parts:
 * AbilityInfo, the class providing all the necessary info about ability type, descriptive info, and activation methods.
 * AbilityInstance, the class providing instance-specific of the ability progressing in the world.
@@ -51,13 +51,13 @@ public String getBindUsage() {
 ```
 
 That covers the basics of an AbilityInfo class. We'll revisit this class a bit later in the tutorial, but for now we can move onto FireblastInstance, our class that extends AbilityInstance.
-# Chapter 2 - Ability Instances
+# Ability Instances
 
 
-# Chapter 3 - Locations & Effects
+# Locations & Effects
 
-# Chapter 4 - Vectors & Locomotion
+# Vectors & Locomotion
 
-# Chapter 5 - Hitting Blocks & Entities
+# Hitting Blocks & Entities
 
-# Chapter 6 - Configuration
+# Configuration
