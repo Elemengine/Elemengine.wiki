@@ -154,7 +154,7 @@ protected boolean onUpdate(double timeDelta) {
     double dy = dir.getY() * travel;
     double dz = dir.getZ() * travel;
     
-    //add the components to our location to move it along the direction at our desired speed
+    //add the components to our location to move it along the direction at our desired speed.
     //doing it in this way allows us to move the location without modifying our direction
     loc.add(dx, dy, dz);
     
@@ -181,7 +181,7 @@ protected boolean onUpdate(double timeDelta) {
     double dy = dir.getY() * travel;
     double dz = dir.getZ() * travel;
     
-    //add the components to our location to move it along the direction at our desired speed
+    //add the components to our location to move it along the direction at our desired speed.
     //doing it in this way allows us to move the location without modifying our direction
     loc.add(dx, dy, dz);
     
@@ -192,7 +192,7 @@ protected boolean onUpdate(double timeDelta) {
     return traveled <= 15.0;
 }
 ```
-So, our ability will now only travel for 15 blocks before it stops updating
+So, our ability will now only travel for 15 blocks before it stops updating. Now we've made an ability that moves through the world with visual/auditory effects, next we'll look at how to interact with blocks and entities that already exist in the world.
 # Hitting Blocks & Entities
 
 # Configuration
