@@ -1,5 +1,5 @@
 # Prerequisites
-There are two strict prerequisites you must have before diving into ability development:
+There are a few strict prerequisites you must have before diving into ability development:
 * Knowledge and experience with the Java programming language
 * Ability to use a Java-compatible IDE
 * Maven / Gradle knowledge and experience (enough to build a jar)
