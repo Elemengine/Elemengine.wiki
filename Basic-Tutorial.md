@@ -359,7 +359,7 @@ public class FireblastInstance extends AbilityInstance<Fireblast> {
         world.spawnParticle(Particle.FLAME, loc, 3, 0.2f, 0.2f, 0.2f);
         world.playSound(loc, Sound.BLOCK_FIRE_AMBIENT, SoundCategory.PLAYERS, 1.0f, 1.3f);
         
-        //calculate the distance we are traveling in this update at 30 blocks/second
+        //calculate the distance we are traveling in this update
         double travel = speed * timeDelta;
         
         //check if our ability will hit anything when it moves forward
