@@ -293,7 +293,7 @@ public FireblastInstance(Fireblast provider, AbilityUser user) {
 ```
 This makes our attribute values the same as our configured values! The final step is going through the class and replacing the hardcoded values with our fields. And thus, we have fully made a basic Fireblast ability! The final code for both classes is shown below. Readers are now encouraged to try out any ideas they may have come up with while following this tutorial, trying out more complex visuals, or attempting new types of abilities.
 
-#### Fireblast.java
+`Fireblast.java`
 ```java
 public class Fireblast extends AbilityInfo implements Bindable {
 
@@ -323,7 +323,7 @@ public class Fireblast extends AbilityInfo implements Bindable {
 }
 ```
 
-#### FireblastInstance.java
+`FireblastInstance.java`
 ```java
 public class FireblastInstance extends AbilityInstance<Fireblast> {
     
