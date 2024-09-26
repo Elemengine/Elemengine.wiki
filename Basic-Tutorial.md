@@ -347,7 +347,7 @@ public class FireblastInstance extends AbilityInstance<Fireblast> {
     @Override
     protected boolean onStart() {
         user.sendMessage("You activated Fireblast");
-        user.addCooldown(provider, 1000);
+        user.addCooldown(provider, cooldown);
         loc = user.getEyeLocation();
         dir = user.getDirection();
         return true;
@@ -360,13 +360,13 @@ public class FireblastInstance extends AbilityInstance<Fireblast> {
         world.playSound(loc, Sound.BLOCK_FIRE_AMBIENT, SoundCategory.PLAYERS, 1.0f, 1.3f);
         
         //calculate the distance we are traveling in this update at 30 blocks/second
-        double travel = 30.0 * timeDelta;
+        double travel = speed * timeDelta;
         
         //check if our ability will hit anything when it moves forward
         RayTraceResult ray = world.rayTrace(loc, dir, travel, FluidCollisionMode.ALWAYS, true, 0.4f, e -> !e.getUniqueId().equals(user.getUniqueID()));
         if (ray != null) {
             if (ray.getHitEntity() instanceof LivingEntity lent) {
-                Entities.damage(lent, 2.0, this, false);
+                Entities.damage(lent, damage, this, false);
                 world.spawnParticle(Particle.SMOKE, loc, 8, 0.3f, 0.3f, 0.3f);
             } else if (ray.getHitBlock() != null) {
                 world.spawnParticle(Particle.EXPLOSION, loc, 1);
@@ -388,7 +388,7 @@ public class FireblastInstance extends AbilityInstance<Fireblast> {
         traveled += travel;
         
         //only return true if our traveled distance is within the max range, 15 blocks in our case
-        return traveled <= 15.0;
+        return traveled <= range;
     }
     
     @Override
