@@ -79,7 +79,7 @@ For now we'll just put a message in the `onStart` method and add a cooldown for 
 @Override
 protected boolean onStart() {
     user.sendMessage("You activated Fireblast");
-    user.addCooldown(this.getProvider(), 1000);
+    user.addCooldown(provider, 1000);
     return false;
 }
 
