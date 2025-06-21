@@ -274,14 +274,14 @@ You should notice that all of these are assigned values, and this is very import
 
 Now that we have the configuration setup, we will also make the variables in our instance class. In our instance class, we will instead make fields with the `@Attribute` annotation. This annotation will allow systems to interact with and modify the values of our ability without needing to actually know anything about our ability. The `@Attribute` annotation takes a String as its value, which acts as an identifier for the attribute. We'll make all the same fields:
 ```java
-@Attribute(DAMAGE) double damage;
-@Attribute(SPEED) double speed;
-@Attribute(RANGE) double range;
-@Attribute(COOLDOWN) long cooldown;
+@Attribute double damage;
+@Attribute double speed;
+@Attribute double range;
+@Attribute long cooldown;
 ```
 AbilityInstances have common attribute names that can be used for consistency and ease of use. A full list can be found in the AbilityInstance class.
 
-You may have noticed that these fields are not given values. By default, attributes will attempt to pull a configurable value from the provider with the same name as the attribute. If we wanted to pull the values ourselves, we would set the `auto` field within the Attribute annotation to `false`. The final step is going through the class and replacing the hardcoded values with our fields. And thus, we have fully made a basic Fireblast ability! The final code for both classes is shown below. Readers are now encouraged to try out any ideas they may have come up with while following this tutorial, trying out more complex visuals, or attempting new types of abilities.
+You may have noticed that these fields are not given values. By default, attributes will attempt to pull a configurable value from the provider with the same name as the attribute. The name of the attribute can also be specified through the `value` field, or will use the field's name if omitted. If we wanted to pull the values ourselves, we would set the `auto` field within the Attribute annotation to `false`. The final step is going through the class and replacing the hardcoded values with our fields. And thus, we have fully made a basic Fireblast ability! The final code for both classes is shown below. Readers are now encouraged to try out any ideas they may have come up with while following this tutorial, trying out more complex visuals, or attempting new types of abilities.
 
 `Fireblast.java`
 ```java
