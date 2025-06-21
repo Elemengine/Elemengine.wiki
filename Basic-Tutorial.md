@@ -281,17 +281,7 @@ Now that we have the configuration setup, we will also make the variables in our
 ```
 AbilityInstances have common attribute names that can be used for consistency and ease of use. A full list can be found in the AbilityInstance class.
 
-You may have noticed that these fields are not given values. We want to assign them in the constructor, copying over the fields from our AbilityInfo class. This makes our constructor look like:
-```java
-public FireblastInstance(Fireblast provider, AbilityUser user) {
-    super(provider, user);
-    this.damage = provider.damage;
-    this.speed = provider.speed;
-    this.range = provider.range;
-    this.cooldown = provider.cooldown;
-}
-```
-This makes our attribute values the same as our configured values! The final step is going through the class and replacing the hardcoded values with our fields. And thus, we have fully made a basic Fireblast ability! The final code for both classes is shown below. Readers are now encouraged to try out any ideas they may have come up with while following this tutorial, trying out more complex visuals, or attempting new types of abilities.
+You may have noticed that these fields are not given values. By default, attributes will attempt to pull a configurable value from the provider with the same name as the attribute. If we wanted to pull the values ourselves, we would set the `auto` field within the Attribute annotation to `false`. The final step is going through the class and replacing the hardcoded values with our fields. And thus, we have fully made a basic Fireblast ability! The final code for both classes is shown below. Readers are now encouraged to try out any ideas they may have come up with while following this tutorial, trying out more complex visuals, or attempting new types of abilities.
 
 `Fireblast.java`
 ```java
